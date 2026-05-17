@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:       #0a0c10;
+  --surface:  #111318;
+  --card:     #161921;
+  --border:   #232730;
+  --accent:   #c8f135;
+  --accent2:  #3dffc0;
+  --accent3:  #ff6b6b;
+  --muted:    #4a5568;
+  --text:     #e8ecf0;
+  --text-dim: #7a8694;
+  --radius:   12px;
+  --font:     'Syne', sans-serif;
+  --mono:     'DM Mono', monospace;
+}
+
+html, body, #root {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse 80% 40% at 50% -10%, rgba(200,241,53,0.07) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 30% at 90% 60%, rgba(61,255,192,0.04) 0%, transparent 50%);
+}
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }

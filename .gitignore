@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+pyvenv.cfg
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.log
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+
+# Local DB
+database/data.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
